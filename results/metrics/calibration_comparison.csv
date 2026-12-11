@@ -1,0 +1,5 @@
+method,brier_score,log_loss,ece
+uncalibrated sigmoid(gamma*z),0.7688,6.0218,0.7909
+Platt-calibrated,0.0854,0.3006,0.0284
+isotonic (fitted on validation),0.0896,0.3335,0.0425
+0.0833,0.0833,0.0833,0.0833

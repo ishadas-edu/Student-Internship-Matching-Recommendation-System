@@ -1,0 +1,4 @@
+model,seeds,precision_at_10_mean,precision_at_10_std,recall_at_10_mean,recall_at_10_std,ndcg_at_10_mean,ndcg_at_10_std,mrr_mean,mrr_std,recall_at_50_mean,recall_at_50_std
+Global only (full-catalog),5,0.568,0.053,0.096,0.021,0.592,0.055,0.716,0.026,0.267,0.031
+Local only (phrase-level late interaction),3,0.658,0.047,0.113,0.018,0.673,0.048,0.736,0.029,0.291,0.021
+Local + global fused,3,0.710,0.077,0.111,0.023,0.730,0.089,0.800,0.053,0.322,0.024

@@ -1,0 +1,8 @@
+method,precision_at_10,recall_at_10,ndcg_at_10,mrr,notes
+Skill-Overlap (label-derived upper bound),0.9429,0.1903,1,1,Deterministic label-derived reference
+Popularity (no personalization),0.418,0.06,0.445,0.573,Train candidate positive counts
+TF-IDF Cosine,0.3464,0.0959,0.3744,0.5741,max_features=5000 stop_words=english
+BM25,0.2429,0.0811,0.3142,0.5411,BM25Okapi
+DSSM - pointwise margin loss (collapses),0.0607,0.0015,0.0504,0.0909,Score matrix std=0.004721
+DSSM - 2-Arm Fused group-softmax (5 seeds mean),0.3893,0.0567,0.3939,0.5287,std: P@10=0.0376 R@10=0.0104 NDCG@10=0.0460 MRR=0.0684
+DSSM - full-catalog (5 seeds mean),0.5679,0.0958,0.5924,0.7164,std: P@10=0.0528 R@10=0.0208 NDCG@10=0.0549 MRR=0.0261

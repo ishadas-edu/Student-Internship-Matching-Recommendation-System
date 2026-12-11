@@ -1,0 +1,97 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.iml
+.project
+.pydevproject
+.settings/
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+credentials.json
+
+# Raw / processed datasets (kept locally, excluded from Git)
+data/raw/*.csv
+data/raw/*.zip
+data/processed/*
+
+# Large generated model files and training/export artifacts
+models/*.keras
+models/*.h5
+models/*.hdf5
+models/*.pb
+models/*.onnx
+models/*.pt
+models/*.pth
+models/*.pkl
+models/*.pickle
+models/sbert_model_name.txt
+*.keras
+*.h5
+*.hdf5
+*.pb
+*.onnx
+*.pt
+*.pth
+*.pkl
+*.pickle
+*.npy
+*.npz
+sbert_model_name.txt
+
+# Dataset archives and temporary/output files
+*.zip
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+*.log
+*.out
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini

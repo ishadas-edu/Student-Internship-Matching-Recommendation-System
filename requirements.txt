@@ -1,0 +1,11 @@
+# Python dependencies identified from notebooks/2_Arm_DSSM_Latest(1) (2).ipynb
+# Package versions are intentionally unpinned to match the notebook imports without guessing.
+# Note: The notebook also uses google.colab.files when run inside Google Colab.
+
+matplotlib
+numpy
+pandas
+rank_bm25
+scikit-learn
+sentence-transformers
+tensorflow
